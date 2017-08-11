@@ -5,7 +5,6 @@
 * **[Big Picture](Big-Picture)**
 * **[Architecture](Architecture)**
 * **[API Documentation](https://sap.github.io/service-fabrik-broker/index.html)**
-* **[Broker Admin API Documentation](Broker-Admin-API-Documentation)**
 
 #### Components Quick Reference
 
