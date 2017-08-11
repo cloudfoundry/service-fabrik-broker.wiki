@@ -1,0 +1,12 @@
+#### Mission
+
+> Well defined contract and infrastructure to provision and operate CF services,<br/>so that we can grow our platform service offering significantly and sustainably.
+
+* **[Big Picture](Big-Picture)**
+* **[Architecture](Architecture)**
+* **[API Documentation](https://sap.github.io/service-fabrik-broker/index.html)**
+* **[Broker Admin API Documentation](Broker-Admin-API-Documentation)**
+
+#### Components Quick Reference
+
+![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/img/component-quick-reference.png?raw=true)
