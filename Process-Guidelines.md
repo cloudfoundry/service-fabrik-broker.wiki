@@ -1,1 +1,2 @@
 * **[Process to Submit a Patch](https://github.com/SAP/service-fabrik-broker/wiki/Process-to-Submit-a-Patch)**
+* **[Patch Review and Acceptance](https://github.com/SAP/service-fabrik-broker/wiki/Patch-Review-&-Acceptance)**
