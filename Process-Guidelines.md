@@ -1,0 +1,1 @@
+* **[Process to Submit a Patch](https://github.com/SAP/service-fabrik-broker/wiki/Process-to-Submit-a-Patch)**
