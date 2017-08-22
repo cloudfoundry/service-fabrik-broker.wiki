@@ -15,6 +15,13 @@
 * Have one single commit for each pull request
 * Now create a pull request to the master branch
 * To append a change after staging the file use the git commit –amend, rest of the flow remains same
-  
+
+#### How to squash multiple commits
+
+A simple way to merge last 3 commits and to write the new commit message from scratch is:
+```
+git reset --soft HEAD~3 && git commit
+```
+
 **References**  
 [1] How to write good [commit](https://wiki.openstack.org/wiki/GitCommitMessages) messages
