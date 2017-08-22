@@ -4,7 +4,7 @@
 * Create a topic branch use the branch name as “bug/<bug-number>” or “feature/<feature-name>”
 * A patch should always have a reference bug/issue number
 * Make the changes and run all the necessary tests
-* Never use “git commit -m” option instead just use “git commit”.
+* Never use `git commit -m` option instead just use `git commit`.
 * Provide the following fields once you hit the vim or nano editor
     * Closes-Bug: issues: bug_Id
     * Description: Add single liner to explain what it does a bug or a feature
@@ -14,7 +14,7 @@
 * Push the changes to your fork
 * Have one single commit for each pull request
 * Now create a pull request to the master branch
-* To append a change after staging the file use the git commit –amend, rest of the flow remains same
+* To append a change after staging the file use the `git commit –amend`, rest of the flow remains same
 
 #### How to squash multiple commits
 
