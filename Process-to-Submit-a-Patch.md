@@ -1,6 +1,6 @@
 ### Steps to Create a patch
 
-* Fork the repository and make a local clone
+* Fork the repository and make a local clone. If already cloned, then [synch](https://help.github.com/articles/syncing-a-fork/) them.
 * Create a topic branch use the branch name as “bug/<bug-number>” or “feature/<feature-name>”
 * A patch should always have a reference bug/issue number
 * Make the changes and run all the necessary tests
