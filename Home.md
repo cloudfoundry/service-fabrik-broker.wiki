@@ -6,7 +6,7 @@
 * **[Architecture](Architecture)**
 * **[API Documentation](https://sap.github.io/service-fabrik-broker/index.html)**
 * **[Process Guidelines](https://github.com/SAP/service-fabrik-broker/wiki/Process-Guidelines)**
-* **[Resources](https://github.com/SAP/service-fabrik-broker/wiki/Learning-Resources)**
+* **[Resources](https://github.com/SAP/service-fabrik-broker/wiki/Resources)**
 
 #### Components Quick Reference
 
