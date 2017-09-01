@@ -5,6 +5,7 @@
 
 ### **Blogs**
 * [Service Fabrik Goes Open Source](https://blogs.sap.com/2017/08/21/service-fabrik-from-sap-goes-open-source)
+* [Service Fabrik Incubating Alongside Cloud Foundry Community](https://cloudfoundry.org/service-fabrik-incubating-alongside-cloud-foundry-community/)
 
 ### **Videos**
 * [Service Fabrik@Silicon Valley Summit](https://www.youtube.com/watch?v=yO-uCZekjSg)
