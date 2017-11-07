@@ -22,6 +22,14 @@ A simple way to merge last 3 commits and to write the new commit message from sc
 ```
 git reset --soft HEAD~3 && git commit
 ```
+#### Synch your cloned repo with master
+Whenever you start working on a new fix/feature, if you have already cloned the repo first ensure its kept in synch with master. It can be easily done with the following:
+```
+git fetch upstream
+git reset --hard upstream/master
+git push --force origin master
+```
+
 
 **References**  
 [1] How to write good [commit](https://wiki.openstack.org/wiki/GitCommitMessages) messages
