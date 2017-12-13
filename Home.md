@@ -4,7 +4,7 @@
 
 * **[Big Picture](Big-Picture)**
 * **[Architecture](Architecture)**
-* **[API Documentation](https://sap.github.io/service-fabrik-broker/index.html)**
+* **[API Documentation](https://cloudfoundry-incubator.github.io/service-fabrik-broker/index.html)**
 * **[Process Guidelines](https://github.com/SAP/service-fabrik-broker/wiki/Process-Guidelines)**
 * **[Resources](https://github.com/SAP/service-fabrik-broker/wiki/Resources)**
 * **[Service Fabrik Goals Available Features and Roadmap](https://github.com/SAP/service-fabrik-broker/wiki/Service-Fabrik-Goals-Available-Features-&-Roadmap)**
