@@ -51,4 +51,4 @@ plan:
 ```
 Now, added fields can be seen in updated dashboard
 
-![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/img/preconfigured-dashboard.png?raw=true)
+![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/img/configured-dashboard.png?raw=true)
