@@ -16,7 +16,7 @@ Dashboard: https://service-fabrik-broker.bosh-lite.com/manage/instances/24731fb8
 ```
 Service information section of dashboard looks like following by default
 
-![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/img/preconfigured-dashboard.png?raw=true)
+![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/img/default-dashboard.png?raw=true)
 
 This section of service instance dashboard can be configured to have extra rows in each panel.
 Let's add Additional information in each panel. To do that, we will have to write a dashboard template and specify added fields inside template. Let's write a template example.
@@ -51,4 +51,6 @@ plan:
 ```
 Now, added fields can be seen in updated dashboard
 
-![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/img/configured-dashboard.png?raw=true)
+![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/img/custom-dashboard.png?raw=true)
+
+In custom dashboard, introduced fields can be seen in highlights.
