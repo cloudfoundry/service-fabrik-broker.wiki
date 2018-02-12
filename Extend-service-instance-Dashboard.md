@@ -1,6 +1,6 @@
 ### How to extend service instance dashboard
 
-Service Fabrik provides a pre configured default dashboard for service instances, the link to the same can be found in service instance description.
+Service Fabrik provides a default dashboard for service instances, the link to the same can be found in service instance description.
 ```
 cf service blueprint-instance
 
