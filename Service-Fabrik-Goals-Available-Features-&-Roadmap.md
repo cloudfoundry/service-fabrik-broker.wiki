@@ -17,11 +17,14 @@ Service Fabrik is envisioned as one-stop for provisioning & management of enterp
 * Integration guide for the service developers to integrate their services.
 * Logical volume driver for Docker.
 * Backup scheduler to take backup of service instances in every defined timeframe.
+* Scheduled update of BOSH based service instances.
+* Service instance provisioning via BOSH V2.0 manifest. (Moving IAAS specific details to cloud-config).
+* Compliant with OSBAPI spec 2.12.
 
 ### Roadmap
-* Scheduled update window for service instances.
-* BOSH based service provisioning using BOSH 2.0 features like cloud-config.
 * Offer a CF command line interface (CLI) plugin for all additional capabilities not natively supported by Cloud Foundry Cloud Controller.
+* Network isolation of services (IAAS level).
+* Cross consumption of services. Support for K8s to create/consume services via Service Fabrik Broker.
 * Implement an ops/management UI for the fleet of services/service instances.
 * Pluggability to integrate different monitoring and logging solution
 * Support integration to other backup and restore solution.
