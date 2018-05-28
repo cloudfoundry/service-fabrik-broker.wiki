@@ -35,16 +35,16 @@ To demonstrate usage clearly, we will be writing 2 sample hooks, One in each scr
 Let's say we want to execute an action as part of PreCreate. We will name it `Blueprint`.
 The PreCreate action script for `Blueprint` action should be named `Blueprint_PreCreate`.
 And the other hook we will name `ReserveIps`.
-These sample hooks can be found [here](https://github.com/cloudfoundry-incubator/service-fabrik-broker/tree/master/config/templates/actions)
+These sample hooks can be found [here](https://github.com/cloudfoundry-incubator/service-fabrik-broker/tree/master/deployment_hooks/config/templates/actions)
 
 Names of the actions that are to be executed during lifecycle of individual services can be configured in the services catalog either at service level or plan level. Actions configured at service level will be executed for all service plans and actions defined at a plan level is just executed during the lifecycle of an instance for the particular plan. More than one hook/action could be executed by specifying the actions as a comma separated list. The result of all the actions is aggregated and a name-value pair (name of action/ response of action) is then provided as context for the service's ejs during manifest creation, which can then use the action response appropriately.
 https://github.com/cloudfoundry-incubator/service-fabrik-boshrelease/blob/master/services/blueprint.yml.erb#L27
-https://github.com/cloudfoundry-incubator/service-fabrik-boshrelease/blob/master/services/blueprint-manifest.yml.ejs#L58
+https://github.com/cloudfoundry-incubator/service-fabrik-boshrelease/blob/master/services/blueprint-manifest.yml.ejs#L70
 
 These actions has to be defined in service-fabrik manifest if service-farbik is being deployed through bosh, in case of running broker locally, actions should be defined in `settings.yml`.
 `actions` node in manifest should have action script name and it's base64 encoded value as name value pair.
 
-https://github.com/cloudfoundry-incubator/service-fabrik-broker/blob/master/config/settings.yml#L417
+https://github.com/cloudfoundry-incubator/service-fabrik-broker/blob/master/deployment_hooks/config/settings.yml#L50
 
 ## Input to scripts
 The input arguments to the script will be an exhaustive but limited json object `context`.
