@@ -43,6 +43,10 @@
 
 ![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/architecture/service-instance-bosh-backup-online.png?raw=true)
 
+###### Create Online Bosh Service Instance Backup [New SF2.0 mechanism]
+
+![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/architecture/SF2.0-service-instance-bosh-backup-online.png?raw=true)
+
 ###### Create Offline Bosh Service Instance Backup
 
 ![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/architecture/service-instance-bosh-backup-offline.png?raw=true)
