@@ -41,17 +41,17 @@ bosh create-env bosh.yml \
 bosh -e 192.168.50.6 --ca-cert <(bosh2 int ./creds.yml --path /director_ssl/ca) alias-env bosh
 ```
 ### Log into the Director
-
+```shell
 export BOSH_CLIENT=admin
 export BOSH_CLIENT_SECRET=`bosh2 int ./creds.yml --path /admin_password`
-Run bosh2 -e vbox env, it equals with running bosh status in Bosh1.
+```
 
 ### Enable bosh ssh
-
+```shell
 sudo route add -net 10.244.0.0/16    192.168.50.6 # Mac OS X
 sudo route add -net 10.244.0.0/16 gw 192.168.50.6 # Linux
 route add           10.244.0.0/16    192.168.50.6 # Windows
-
+```
 ### SSH to the Director as jumpbox User
 ```shell
 bosh int ./creds.yml --path /jumpbox_ssh/private_key > ~/.ssh/bosh-virtualbox.key
