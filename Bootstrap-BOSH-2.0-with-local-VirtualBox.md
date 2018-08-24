@@ -53,10 +53,11 @@ sudo route add -net 10.244.0.0/16 gw 192.168.50.6 # Linux
 route add           10.244.0.0/16    192.168.50.6 # Windows
 
 ### SSH to the Director as jumpbox User
-
+```shell
 bosh int ./creds.yml --path /jumpbox_ssh/private_key > ~/.ssh/bosh-virtualbox.key
 chmod 600 ~/.ssh/bosh-virtualbox.key
 ssh -i ~/.ssh/bosh-virtualbox.key jumpbox@192.168.50.6
+```
 
 ##  Keep your boshlite env preserved
 Although it is really easy to install boshlite but still you may want to preserve the state of vm all the time.
