@@ -68,6 +68,6 @@ vboxmanage controlvm $(bosh int ~/bosh-deployment/state.json --path /current_vm_
 # To start vm
 vboxmanage startvm $(bosh int ~/bosh-deployment/state.json --path /current_vm_cid) --type headless
 ```
-Pro Tip: keep your boshlite safe, for the world is dark and full of terrors.
+**Pro Tip: Keep your boshlite safe, for the world is dark and full of terrors.**
 
 [Source](https://www.starkandwayne.com/blog/bosh-lite-on-virtualbox-with-bosh2/)
