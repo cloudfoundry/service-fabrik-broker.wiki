@@ -28,7 +28,7 @@ bosh create-env bosh.yml \
   -o virtualbox/outbound-network.yml \
   -o bosh-lite.yml \
   -o bosh-lite-runc.yml \
-  -o jumpbox-user.yml \f
+  -o jumpbox-user.yml \
   --vars-store ./creds.yml \
   -v director_name="Bosh Lite Director" \
   -v internal_ip=192.168.50.6 \
