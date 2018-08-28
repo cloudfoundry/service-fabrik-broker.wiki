@@ -22,7 +22,7 @@ Provide a service provisioning and operations solution:
 
 #### Features/Deliverables
 
-![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/img/component-quick-reference.png?raw=true)
+![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/img/SF2.0-component-quick-reference.png?raw=true)
 
 The features/deliverables of the Service Fabrik are:
 
