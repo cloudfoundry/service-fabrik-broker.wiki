@@ -73,7 +73,7 @@ route add           10.244.0.0/16    192.168.50.6 # Windows
 Set up `CF api` and login as `admin`. If you do not have cf cli installed yet, you can follow [Install CF CLI](https://docs.cloudfoundry.org/cf-cli/install-go-cli.html).
 ```shell
 cf api https://api.bosh-lite.com --skip-ssl-validation
-export CF_ADMIN_PASSWORD=$(bosh2 int ./deployment-vars.yml --path /cf_admin_password)
+export CF_ADMIN_PASSWORD=$(bosh int ./deployment-vars.yml --path /cf_admin_password)
 cf auth admin $CF_ADMIN_PASSWORD
 ```
 
