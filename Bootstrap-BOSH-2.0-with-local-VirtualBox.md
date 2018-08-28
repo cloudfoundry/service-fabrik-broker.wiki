@@ -1,4 +1,4 @@
-> This blog shows how you can bring up a BOSH-Lite directly on your VirtualBox using bosh2 quickly
+> This blog shows how you can bring up a BOSH-Lite directly on your VirtualBox using bosh quickly
 
 ##  Requirements on your machine
 
@@ -38,12 +38,12 @@ bosh create-env bosh.yml \
 ```
 ### Setup Alias as vbox
 ```shell
-bosh -e 192.168.50.6 --ca-cert <(bosh2 int ./creds.yml --path /director_ssl/ca) alias-env bosh
+bosh -e 192.168.50.6 --ca-cert <(bosh int ./creds.yml --path /director_ssl/ca) alias-env bosh
 ```
 ### Log into the Director
 ```shell
 export BOSH_CLIENT=admin
-export BOSH_CLIENT_SECRET=`bosh2 int ./creds.yml --path /admin_password`
+export BOSH_CLIENT_SECRET=`bosh int ./creds.yml --path /admin_password`
 ```
 
 ### Enable bosh ssh
