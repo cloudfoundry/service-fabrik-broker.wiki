@@ -68,6 +68,9 @@ vboxmanage controlvm $(bosh int ~/bosh-deployment/state.json --path /current_vm_
 # To start vm
 vboxmanage startvm $(bosh int ~/bosh-deployment/state.json --path /current_vm_cid) --type headless
 ```
+
+It is recommended to save `state.json` and `creds.yml` stored locally and the same `create-env` command can be run to resurrect bosh in worst scenerios.
+ 
 **Pro Tip: Keep your boshlite safe, for the world is dark and full of terrors.**
 
 [Source](https://www.starkandwayne.com/blog/bosh-lite-on-virtualbox-with-bosh2/)
