@@ -11,4 +11,4 @@
 
 #### Components Quick Reference
 
-![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/img/component-quick-reference.png?raw=true)
+![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/img/SF2.0-component-quick-reference.png?raw=true)
