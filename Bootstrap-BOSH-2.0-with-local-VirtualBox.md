@@ -73,4 +73,7 @@ It is recommended to save `state.json` and `creds.yml` stored locally and the sa
  
 **Pro Tip: Keep your boshlite safe, for the world is dark and full of terrors.**
 
+## Hack for bringing back crashed BOSH-lite to life
+To bring back a crashed BOSH-lite to life, just change something small like password in the `creds.yml` and deploy again using the earlier command. It would start working again!
+
 [Source](https://www.starkandwayne.com/blog/bosh-lite-on-virtualbox-with-bosh2/)
