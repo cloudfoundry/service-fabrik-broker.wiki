@@ -17,12 +17,12 @@ cd cf-deployment
 
 #### Upload stemcell:
 ```shell
-bosh -e vbox upload-stemcell https://bosh.io/d/stemcells/bosh-warden-boshlite-ubuntu-trusty-go_agent
+bosh -e bosh upload-stemcell https://bosh.io/d/stemcells/bosh-warden-boshlite-ubuntu-trusty-go_agent
 ```
 
 #### Upload/update cloud-config for cf deployment:
 ```shell
-bosh -e vbox update-cloud-config iaas-support/bosh-lite/cloud-config.yml
+bosh -e bosh update-cloud-config iaas-support/bosh-lite/cloud-config.yml
 ```
 
 #### Deploy CF:
@@ -33,7 +33,7 @@ bosh -e bosh -d cf deploy cf-deployment.yml \
   --vars-store deployment-vars.yml \
   -v system_domain=bosh-lite.com
 ```
-Run bosh -e vbox -d cf instances and you will see:
+Run bosh -e bosh -d cf instances and you will see:
 
 ```shell
 Deployment 'cf'
