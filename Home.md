@@ -12,3 +12,7 @@
 #### Components Quick Reference
 
 ![Missing](https://github.com/sap/service-fabrik-broker/blob/gh-pages/img/SF2.0-component-quick-reference.png?raw=true)
+
+#### Service Fabrik 2.0 High level Architecture
+
+![Missing](https://github.com/cloudfoundry-incubator/service-fabrik-broker/blob/gh-pages/img/SF%202.0%20architecture.png?raw=true)
