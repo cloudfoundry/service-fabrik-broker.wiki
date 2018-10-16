@@ -1,0 +1,1 @@
+![Missing](https://raw.githubusercontent.com/cloudfoundry-incubator/service-fabrik-broker/gh-pages/img/service-fabrik.svg?sanitize=true)
