@@ -17,3 +17,9 @@ When some error occurs with broker during any lifecycle operation. Service Broke
 
 ### Store
 **50001**: Default backup/restore error
+
+## More Debugging
+Further admin can see the actual error message from corresponding crd
+```
+kubectl get director <id> -o json | jq -r '.status.error' 
+```
