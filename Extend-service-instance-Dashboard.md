@@ -1,3 +1,17 @@
+### How to provide custom dashboard
+
+If a service has its own custom dashboard, it can send the url to that dashboard as well. To do so, it can leverage custom dashboard url template for their plans. Under SFPlans or the plan metadata, one needs to add the following metadata. 
+
+```
+  manager:
+    settings:
+      dashboard_url_template: aHR0cHM6Ly8ke2luc3RhbmNlX2lkfS5teWRvbWFpbi5jb20vdWk=
+
+```
+
+In this, the value of `dashboard_url_template` is a base64 encoded string of the url template. For example, if the URL is of the form `https://${instance_id}.mydomain.com/ui`, then you have to base64 encode it and set it as the value. the expression ${instance_id} will be automatically evaluated in the runtime. You can use more variables like `plan_id` `service_id` which are part of body or parameters of standard OSBAPI request.
+
+
 ### How to extend service instance dashboard
 
 Service Fabrik provides a default dashboard for service instances, the link to the same can be found in service instance description.
