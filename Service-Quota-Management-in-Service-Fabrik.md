@@ -39,3 +39,8 @@ As a Service Provider, if one wants to define quotas on services provisioned, It
     ```
 
   * Remaining quota is calculated based on above two values and based on that provision request is allowed.
+
+**Limitations**
+
+* Assumes consuming platform to be only one and only Cloud Foundry
+* CF admin credentials are needed in order to get number of service instances in an organization.
