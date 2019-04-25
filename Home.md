@@ -2,17 +2,18 @@
 
 > Well defined contract and infrastructure to provision and operate CF services,<br/>so that we can grow our platform service offering significantly and sustainably.
 
-* **[Big Picture](Big-Picture)**
-* **[Architecture](Architecture)**
-* **[API Documentation](https://cloudfoundry-incubator.github.io/service-fabrik-broker/index.html)**
-
-* **[Bootstrap-BOSH-2.0-with-local-VirtualBox](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Bootstrap-BOSH-2.0-with-local-VirtualBox)**
-* **[Running-Cloud-Foundry-with-BOSH-2.0](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Running-Cloud-Foundry-with-BOSH-2.0)**
-* **[Deployment-hooks-for-service-lifecycle-operations](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Deployment-hooks-for-service-lifecycle-operations)**
-* **[Extend-service-instance-Dashboard](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Extend-service-instance-Dashboard)**
-* **[Resource-structure,-Locking-and-Unlocking-with-apiserver](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Resource-structure,-Locking-and-Unlocking-with-apiserver)**
-* **[Service-Broker-Error-Codes](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Service-Broker-Error-Codes)**
-
+* **Architecture Details**
+  * **[Big Picture](Big-Picture)**
+  * **[Architecture](Architecture)**
+  * **[API Documentation](https://cloudfoundry-incubator.github.io/service-fabrik-broker/index.html)**
+  * **[Resource-structure,-Locking-and-Unlocking-with-apiserver](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Resource-structure,-Locking-and-Unlocking-with-apiserver)**
+* **Setup**
+  * **[Bootstrap-BOSH-2.0-with-local-VirtualBox](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Bootstrap-BOSH-2.0-with-local-VirtualBox)**
+  * **[Running-Cloud-Foundry-with-BOSH-2.0](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Running-Cloud-Foundry-with-BOSH-2.0)**
+* **Features**
+  * **[Deployment-hooks-for-service-lifecycle-operations](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Deployment-hooks-for-service-lifecycle-operations)**
+  * **[Extend-service-instance-Dashboard](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Extend-service-instance-Dashboard)**
+  * **[Service-Broker-Error-Codes](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Service-Broker-Error-Codes)**
 * **[Process Guidelines](https://github.com/SAP/service-fabrik-broker/wiki/Process-Guidelines)**
 * **[Resources](https://github.com/SAP/service-fabrik-broker/wiki/Resources)**
 * **[Service Fabrik Goals Available Features and Roadmap](https://github.com/SAP/service-fabrik-broker/wiki/Service-Fabrik-Goals-Available-Features-&-Roadmap)**
