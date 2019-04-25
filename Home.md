@@ -4,8 +4,10 @@
 
 * **Architecture Details**
   * **[Big Picture](Big-Picture)**
-  * **[Architecture](Architecture)**
+  * **[High Level Architecture](Architecture)**
+  * **[Service Fabrik Inter-operator detailed Architecture](https://github.com/cloudfoundry-incubator/service-fabrik-broker/blob/gh-pages/inter-operator/architecture/basic.md)**
   * **[API Documentation](https://cloudfoundry-incubator.github.io/service-fabrik-broker/index.html)**
+  * **[Service Fabrik 2.0 aka Inter-operator](https://github.com/cloudfoundry-incubator/service-fabrik-broker/blob/master/SF2.0.md#service-fabrik-20)**
   * **[Resource-structure,-Locking-and-Unlocking-with-apiserver](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Resource-structure,-Locking-and-Unlocking-with-apiserver)**
 * **Setup**
   * **[Bootstrap-BOSH-2.0-with-local-VirtualBox](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Bootstrap-BOSH-2.0-with-local-VirtualBox)**
