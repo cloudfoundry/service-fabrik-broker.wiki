@@ -15,6 +15,7 @@
 * **Features**
   * **[Deployment-hooks-for-service-lifecycle-operations](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Deployment-hooks-for-service-lifecycle-operations)**
   * **[Extend-service-instance-Dashboard](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Extend-service-instance-Dashboard)**
+  * **[Quota Management](Service-Quota-Management-in-Service-Fabrik)**
   * **[Service-Broker-Error-Codes](https://github.com/cloudfoundry-incubator/service-fabrik-broker/wiki/Service-Broker-Error-Codes)**
 * **[Process Guidelines](https://github.com/SAP/service-fabrik-broker/wiki/Process-Guidelines)**
 * **[Resources](https://github.com/SAP/service-fabrik-broker/wiki/Resources)**
