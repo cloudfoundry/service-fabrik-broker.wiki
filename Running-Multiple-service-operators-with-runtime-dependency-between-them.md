@@ -1,7 +1,7 @@
 # Multiple service operators with runtime dependency
 
 ## Abstract
-With the new design of service-fabrik, it has become very easy and convenient to plug-in multiple service operators without changing the existing codebase. While having multiple service operators running we sometimes may have requirements like one operator depends on the state of other operator to act on its resources. This document describes how this interdependency can be achieved among operators.
+With the new design of service-fabrik, it has become very easy and convenient to plug-in multiple service operators without changing the existing codebase. While having multiple service operators running we sometimes may have requirements where one operator depends on the state of other operator to act on its resources. This document describes how this interdependency can be achieved among operators.
 
 ## Usecase
 For simplicity and understanding the concepts better, we will take an example scenario where 2 service operators are plugged into service-fabrik with following dependency.
@@ -11,22 +11,23 @@ For simplicity and understanding the concepts better, we will take an example sc
   * Creates ABAP deployment given the database is created
 
 In above use case, we see that Bosh Operator is dependent on Haas Operator to create the database instance.
-Let's look at one of the possible solutions which will allow us to enforce this dependency. Before we get into the proposed solution we would briefly go through the current architecture of service-fabrik.
+Let's look at one of the possible solutions which will allow us to enforce this dependency. Before we get into the proposed solution we would briefly go through the current working of service-fabrik.
 
 ## Brief summary of service-fabrik architecture
 
 Service-Fabrik architecture is described in detail in [this document](https://github.com/cloudfoundry-incubator/service-fabrik-broker/blob/gh-pages/inter-operator/architecture/basic.md). It is recommended to go through this document to get better understanding of the broker.
 
 Service-Fabrik is comprised of 2 major components- (i) Broker, (ii) Interoperator.
-Broker component accepts OSB requests from the platform and generates [`SFServiceinstance`](https://github.com/cloudfoundry-incubator/service-fabrik-broker/blob/gh-pages/inter-operator/architecture/basic.md#sfserviceinstance) CR for the provision instance request.
 
-Function of the interoperator is following-
+Broker component accepts OSB requests from the platform and generates [`SFServiceinstance`](https://github.com/cloudfoundry-incubator/service-fabrik-broker/blob/gh-pages/inter-operator/architecture/basic.md#sfserviceinstance) CR on the provision instance request.
+
+Functions of the interoperator are following-
 1. Act on the SFServiceinstance CR
 2. Provision/Update service operator resources which are mentioned in the Plan for that particular service which is part of the catalog
 
 This dynamic discovery of plans allows interoperator to be agnostic of resources of service operator. Service Owners can define these templates as they desire. (More info on templates [here](https://github.com/cloudfoundry-incubator/service-fabrik-broker/blob/gh-pages/inter-operator/architecture/basic.md#templates))
 
-With this background, in the next section we will discuss how we can achieve interdependency b/w service operator by modifying these plan templates.
+With this background, in the next section we will discuss how one can achieve interdependency b/w service operator by modifying these plan templates.
 
 ## Proposed solution
 
@@ -79,6 +80,7 @@ spec:
 status:
   state: succeeded
 ```
+
 For creation of director type instance, the plan templates can be found [here](https://github.com/cloudfoundry-incubator/service-fabrik-broker/blob/rel-2019.T10a/broker/config/settings.yml#L744-L756).
 
 In the current scenario, director type plan uses only one CR which is provisioned with `in_queue` state ([ref](https://github.com/cloudfoundry-incubator/service-fabrik-broker/blob/rel-2019.T10a/broker/config/samples/templates/gotemplates/director/provision.yaml)). Further BoshOperator acts on the Director CR for provisioning only when the state is `in_queue`.
