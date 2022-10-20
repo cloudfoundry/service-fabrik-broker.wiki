@@ -1,0 +1,7 @@
+## Roadmap
+- Support for OSB 2.17
+- Metering of Service Instance live hours and updates
+- Rate limiting of requests
+- Demo test bed using Kind or MicroK8s
+- Limit the number of bindings per instance
+- Admin APIs - Orphan mitigation of purged instance
