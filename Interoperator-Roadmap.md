@@ -4,4 +4,4 @@
 - Rate limiting of requests
 - Demo test bed using Kind or MicroK8s
 - Limit the number of bindings per instance
-- Admin APIs - Orphan mitigation of purged instance
+- Admin APIs for orphan mitigation of purged instance
